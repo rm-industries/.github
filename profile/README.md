@@ -19,22 +19,24 @@ tooling and automation to the infrastructure that supports them.
 
 ### Etch
 
-A modern approach to managing development environments and dotfiles.
+Manage dotfiles, packages, and developer settings with a plan you can review
+before applying changes.
 
-Etch is built around composable configuration, dependency-aware execution,
-and automation that remains understandable to the person using it.
-
-[Explore Etch](https://github.com/rm-industries/etch)
+[Get started with Etch](https://www.rm-industries.com/etch/docs/getting-started/) · [Source](https://github.com/rm-industries/etch)
 
 ### Forge
 
-An opinionated bootstrap for building modern web projects without rebuilding
-the foundation every time.
+Generate an Astro website with typed content, Sveltia CMS, and workflows
+for GitHub Actions or GitLab CI.
 
-Forge provides a starting point with sensible tooling, automation, quality
-checks, and deployment workflows already in place.
+[Get started with Forge](https://www.rm-industries.com/forge/docs/getting-started/) · [Source](https://github.com/rm-industries/forge)
 
-[Explore Forge](https://github.com/rm-industries/forge)
+### Headstamp
+
+Check and safely fix templated file headers in JavaScript and TypeScript
+with this Oxlint plugin.
+
+[Read the Headstamp setup guide](https://github.com/rm-industries/headstamp#readme)
 
 ## What we care about
 
